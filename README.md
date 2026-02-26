@@ -1,13 +1,13 @@
 ## Hi, I’m Vanshika Agrawal 👋
 
-Full-stack Engineer | MS CS @ UMass Amherst  
-Previously: Full-stack (FE + BE) @ Deutsche Bank | Cloud Engineering Intern @ Bose
+Full-stack Software Engineer | MS CS @ UMass Amherst  
+Previously: Full-stack Software Engineer @ Deutsche Bank | Cloud Engineering Intern @ Bose
 
 📫 vanagrawal@umass.edu  
 🌐 Portfolio: https://vanshika5605.github.io/portfolio/  
 🔗 GitHub: https://github.com/vanshika5605
 
-### Growth timeline
+### Growth as an Engineer
 
 ```mermaid
 flowchart LR
@@ -26,29 +26,6 @@ flowchart LR
 - 📫 How to reach me: **vanagrawal@umass.edu**
 - 😄 Pronouns: **she/her**
 - ⚡ Fun fact: I love **cooking** and **reading**.
-
-### ⭐ Pinned highlights
-
-#### 📈 Stock-Trading-System
-Fault-tolerant stock trading microservices with **LRU caching**, **replicated orders (leader-follower)**, and **automatic failover**.  
-Benchmarked on **AWS at 1,000+ RPS** with **sub-150 ms latency**.  
-Repo: https://github.com/vanshika5605/Stock-Trading-System
-
-#### 🌱 EcoScore
-AI-powered platform that converts **carbon footprint into cash rewards and tiers**.  
-Repo: https://github.com/vanshika5605/EcoScore
-
-#### ✈️ travel-planner
-AI-powered platform designed to enhance and simplify the travel planning experience.  
-Repo: https://github.com/vanshika5605/travel-planner
-
-#### 🏠 UMateFinder
-Roommate recommendation system for UMass students using preferences like living habits, study styles, and interests.  
-Repo: https://github.com/vanshika5605/UMateFinder
-
-#### 👗 Thrift
-Sustainable fashion web app for renting, reselling, and thrifting clothing and personal items.  
-Repo: https://github.com/vanshika5605/Thrift
 
 ### Tech stack
 **Frontend:** React, JavaScript/TypeScript, HTML/CSS  
