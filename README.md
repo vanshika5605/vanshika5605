@@ -20,10 +20,9 @@ flowchart LR
 ### About me
 - 🔭 I’m currently working on **full-stack projects** and sharpening **system design** through distributed-systems builds.
 - 🌱 I’m currently learning **applied AI** concepts, especially **RAG for LLMs**, retrieval strategies, and evaluation.
-- 👯 I’m looking to collaborate on **frontend-heavy full-stack apps**, **distributed systems**, or **RAG prototypes**.
+- 👯 I’m looking to collaborate on **full-stack apps**, **distributed systems**, or **RAG prototypes**.
 
 - 💬 Ask me about **React + UI engineering**, **Java/Spring Boot**, **microservices**, **caching/failover patterns**, and **cloud-native workflows**.
-- 📫 How to reach me: **vanagrawal@umass.edu**
 - 😄 Pronouns: **she/her**
 - ⚡ Fun fact: I love **cooking** and **reading**.
 
